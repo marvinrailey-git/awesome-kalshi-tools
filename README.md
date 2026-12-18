@@ -28,6 +28,7 @@ Maintained with data from [Kalshi Catalog](https://kalshicatalog.com) — the mo
 Automated trading systems that execute strategies against the Kalshi Trading API.
 
 - Browse the full list: [Kalshi Trading Bots →](https://kalshicatalog.com/kalshi-trading-bots)
+- [Tickwise](https://tickwise.agiphi.com/) — no-code rule-based Kalshi automation with free paper simulation, post-only maker orders, daily loss limits, and official Kalshi OAuth 2.0 ([open-source](https://github.com/Agiphi-Inc/tickwise))
 - Common strategies: market making, momentum on breaking news, weather model edges, arbitrage vs other prediction markets
 
 **What to look for in a Kalshi bot:**
